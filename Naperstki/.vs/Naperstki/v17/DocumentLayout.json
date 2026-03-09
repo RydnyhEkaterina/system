@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rudni\\source\\repos\\Naperstki\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B6B665A-C09A-4A81-8DE7-538E97C85C82}|Naperstki.vcxproj|C:\\Users\\rudni\\source\\repos\\Naperstki\\Naperstki.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B6B665A-C09A-4A81-8DE7-538E97C85C82}|Naperstki.vcxproj|solutionrelative:Naperstki.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30A656E5-905A-455A-A9D6-9F9DC761E5AE}|..\\Glass\\Glass.vcxproj|C:\\Users\\rudni\\source\\repos\\Glass\\Glass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88341B98-5D85-4272-8805-BC19450665EC}|..\\Ball\\Ball.vcxproj|C:\\Users\\rudni\\source\\repos\\Ball\\Ball.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Glass.cpp",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\Glass\\Glass.cpp",
+              "RelativeDocumentMoniker": "..\\Glass\\Glass.cpp",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\Glass\\Glass.cpp",
+              "RelativeToolTip": "..\\Glass\\Glass.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-09T20:04:27.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ball.cpp",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\Ball\\Ball.cpp",
+              "RelativeDocumentMoniker": "..\\Ball\\Ball.cpp",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\Ball\\Ball.cpp",
+              "RelativeToolTip": "..\\Ball\\Ball.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-09T20:04:11.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Naperstki.cpp",
+              "DocumentMoniker": "C:\\Users\\rudni\\source\\repos\\Naperstki\\Naperstki.cpp",
+              "RelativeDocumentMoniker": "Naperstki.cpp",
+              "ToolTip": "C:\\Users\\rudni\\source\\repos\\Naperstki\\Naperstki.cpp",
+              "RelativeToolTip": "Naperstki.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-09T20:01:00.141Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
